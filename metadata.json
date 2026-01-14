@@ -1,0 +1,7 @@
+{
+  "name": "CalorieLens",
+  "description": "An intelligent nutrition assistant that tracks calories and analyzes meals using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
